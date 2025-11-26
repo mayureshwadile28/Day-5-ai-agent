@@ -1,0 +1,19 @@
+{
+    "name": "Steve",
+    "company": "Swift",
+    "email": "steav123@gmail.com",
+    "role": "Founder and CEO",
+    "use_case": "Zoho One",
+    "team_size": "10",
+    "timeline": null,
+    "meeting_time": "Thursday, Nov 27 at 10:00 AM",
+    "pain_points": "Disconnection between systems, manual data entry, lack of sales pipeline visibility.",
+    "budget_mentioned": false,
+    "decision_maker_type": "Founder/CEO",
+    "urgency": "Medium",
+    "fit_score": 7,
+    "crm_notes": "Steve is the Founder/CEO of Swift, a company with 10 employees. They are currently using spreadsheets for customer tracking and are experiencing issues with data silos, manual data entry, and lack of sales pipeline visibility. They are interested in Zoho One, specifically Zoho CRM, to solve these problems. Meeting booked with Natalie for Thursday, Nov 27 at 10:00 AM.",
+    "email_subject": "Following up on your Zoho One inquiry",
+    "email_body": "Hi Steve,\n\nIt was great speaking with you today about how Zoho One can help Swift overcome its challenges with disconnected systems and manual data entry.\n\nAs we discussed, Zoho CRM, part of the Zoho One suite, can centralize your customer data, automate your sales process, and provide you with real-time insights into your pipeline and sales forecasts. \n\nI've scheduled a meeting with my colleague Natalie for Thursday, Nov 27 at 10:00 AM. She will walk you through a personalized demo of Zoho One and answer any questions you may have.\n\nThanks again, and I look forward to connecting you with Natalie!\n\nBest regards,\nJoe",
+    "session_id": "20251126225245"
+}

@@ -1,0 +1,62 @@
+{
+  "company_overview": {
+    "name": "Zoho Corporation",
+    "description": "Zoho Corporation is an Indian multinational technology company specializing in cloud-based business software solutions. We offer a comprehensive suite of over 55 integrated applications to streamline business operations.",
+    "mission": "To provide affordable, innovative, and privacy-focused software for businesses of all sizes.",
+    "headquarters": "Chennai, India (Global); Austin, Texas (US)",
+    "key_stats": "100M+ users, 15,000+ employees, serving SMBs and Enterprises globally."
+  },
+  "products": [
+    {
+      "name": "Zoho CRM",
+      "description": "A flagship product for managing customer relationships, sales, and marketing.",
+      "target_audience": "Sales teams, SMBs, Enterprises"
+    },
+    {
+      "name": "Zoho One",
+      "description": "A unified operating system for business with 45+ integrated applications.",
+      "pricing": "All-Employee Plan: ~$37/user/month; Flexible-User Plan: ~$90/user/month"
+    },
+    {
+      "name": "Zoho Books",
+      "description": "Online accounting software for growing businesses.",
+      "pricing": "Free plan available for revenue < $50k/year."
+    },
+    {
+      "name": "Zoho Desk",
+      "description": "Help desk software for great customer support.",
+      "pricing": "Free edition available for up to 3 agents."
+    },
+    {
+      "name": "Zoho Mail",
+      "description": "Secure, ad-free email hosting for businesses."
+    }
+  ],
+  "pricing_general": {
+    "model": "Freemium model. Most products have a free tier for small teams. Paid plans are per-user/month.",
+    "free_tier": "Yes, available for many products like CRM, Desk, Books, Projects (usually limited by users or features).",
+    "trial": "15-30 day free trial for most paid editions. No credit card required for free plans."
+  },
+  "faq": [
+    {
+      "question": "What does Zoho do?",
+      "answer": "We provide a suite of over 55 cloud-based applications to help run your entire business, from CRM and Sales to Finance and HR."
+    },
+    {
+      "question": "Do you have a free tier?",
+      "answer": "Yes! Many of our products like Zoho CRM, Zoho Desk, and Zoho Books have free editions forever. For example, Zoho CRM is free for up to 3 users."
+    },
+    {
+      "question": "Who is this for?",
+      "answer": "Our software is designed for everyone from freelancers and small businesses (SMBs) to large enterprises. We have scalable solutions for every stage of growth."
+    },
+    {
+      "question": "What is Zoho One?",
+      "answer": "Zoho One is our all-in-one suite that gives you access to every major Zoho application for a single monthly price per user."
+    },
+    {
+      "question": "Do I need a credit card to sign up?",
+      "answer": "No, you generally don't need a credit card to sign up for our free plans or trials."
+    }
+  ]
+}
